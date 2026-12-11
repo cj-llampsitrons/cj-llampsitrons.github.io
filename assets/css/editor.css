@@ -1,3 +1,10 @@
-/* 
- * Add your own CSS code for the WYSIWYG editor 
- */
+/* Publii editor preview */
+.lead { font-size: 1.25em; }
+.info-box { padding: 1em 1.25em; background: #E8F5FD; border-left: 5px solid #1767A8; border-radius: 14px; }
+.festa-note { padding: 1.2em 1.4em; border: 3px dashed #FFD23F; border-radius: 14px; font-weight: 700; }
+table { width: 100%; border-collapse: collapse; }
+th { background: #7CC6F2; color: #0F2E4C; text-align: left; }
+th, td { padding: .5em .75em; border: 1px solid #CDE4F4; }
+.gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; }
+.gallery img { width: 100%; aspect-ratio: 1; object-fit: cover; }
+img.post__image--center, .post__image--center { display: block; margin-left: auto; margin-right: auto; }
